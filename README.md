@@ -57,14 +57,6 @@ A cut-off of 552 approves 70% of applicants and lowers the default rate from 8.0
 ![Information value by variable](iv_by_variable.png)
 ![Score distribution](score_distribution.png)
 
-## Limitations
-- **No dates in the data**, so there is no out-of-time test. The PSI compares two random samples of the same data, so it shows the score is consistent across the split, not stable over time.
-- **PD only.** The data has no recovery or exposure-at-default information, so LGD and EAD cannot be modelled from it.
-- **Rejected applicants are missing** (reject inference problem): the model is built only on borrowers who were approved.
-- **The model depends heavily on three external scores.** If those scores change or become unavailable, performance will drop.
-- **Binning is quantile-based** (5 bins). Hand-tuned bins could improve the fit at the cost of more complexity.
 
-Files
-- `home_credit_pd.ipynb`: full code (cleaning, WoE/IV, model, scorecard, PSI, charts)
-- `roc_curve.png`, `iv_by_variable.png`, `score_distribution.png`: charts
+
 
