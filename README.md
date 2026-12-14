@@ -6,7 +6,7 @@ A probability of default (PD) model and credit scorecard built in Python on the 
 Predict which borrowers are likely to have payment difficulties, and turn the model into a credit score with an approve/reject cut-off.
 
 ## Data
-- Source: Kaggle, *Home Credit Default Risk*, file `application_train.csv` (not included in this repository; download it from Kaggle)
+- Source: Kaggle, *Home Credit Default Risk*, file `application_train.csv` 
 - 307,511 loans, 122 columns
 - Target: `TARGET` = 1 means the borrower had payment difficulties (24,825 borrowers), 0 means not
 - Default rate: 8.07% (imbalanced)
