@@ -58,5 +58,42 @@ A cut-off of 552 approves 70% of applicants and lowers the default rate from 8.0
 ![Score distribution](score_distribution.png)
 
 
+---
 
+## SQL-Based Credit Risk Analysis
+
+In addition to Python-based PD modelling, SQL was used to examine loan application patterns and compare default rates across different loan contract types.
+
+### Analyses Performed
+
+**1. Dataset Overview**
+
+- Retrieved the total number of loan applications using `COUNT()`.
+- Analysed 307,511 loan application records.
+
+**2. Loan Type vs Default Rate**
+
+Used SQL aggregation and grouping to compare loan volumes and default rates across different contract types.
+
+| Loan Type | Number of Applications | Default Rate |
+|---|---:|---:|
+| Cash Loans | 278,232 | 8.35% |
+| Revolving Loans | 29,279 | 5.48% |
+
+### Key Findings
+
+- Cash loans represent the majority of loan applications.
+- Cash loans have a higher observed default rate of 8.35%, compared to 5.48% for revolving loans.
+- The difference in default rates highlights the potential relevance of loan contract type in credit risk assessment.
+
+### SQL Concepts Used
+
+- SELECT statements
+- COUNT()
+- GROUP BY
+- Aggregate functions
+- AVG()
+- ROUND()
+
+**Tools:** SQL, SQLite, Python (Pandas)
 
